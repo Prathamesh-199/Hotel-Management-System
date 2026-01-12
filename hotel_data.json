@@ -1,0 +1,64 @@
+{
+    "rooms": [
+        {
+            "number": 101,
+            "rtype": "Single",
+            "price": 1000,
+            "available": true,
+            "guest": null
+        },
+        {
+            "number": 102,
+            "rtype": "Double",
+            "price": 1500,
+            "available": true,
+            "guest": null
+        },
+        {
+            "number": 103,
+            "rtype": "Suite",
+            "price": 2500,
+            "available": true,
+            "guest": null
+        }
+    ],
+    "revenue": 269500,
+    "receipts": [
+        {
+            "ReceiptID": "R0001",
+            "Guest": "p",
+            "Room": 103,
+            "RoomType": "Suite",
+            "CheckIn": "15-01-2026",
+            "CheckOut": "25-02-2026",
+            "Amount": 102500
+        },
+        {
+            "ID": "R0002",
+            "Guest": "pp",
+            "Room": 101,
+            "Type": "Single",
+            "CheckIn": "15-03-2026",
+            "CheckOut": "22-03-2026",
+            "Amount": 7000
+        },
+        {
+            "ID": "R0003",
+            "Guest": "pp",
+            "Room": 103,
+            "Type": "Suite",
+            "CheckIn": "15-01-2026",
+            "CheckOut": "17-03-2026",
+            "Amount": 152500
+        },
+        {
+            "ID": "R0004",
+            "Guest": "pp",
+            "Room": 103,
+            "Type": "Suite",
+            "CheckIn": "22-01-2026",
+            "CheckOut": "25-01-2026",
+            "Amount": 7500
+        }
+    ]
+}
